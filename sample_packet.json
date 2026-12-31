@@ -1,0 +1,7 @@
+﻿{
+  "esmi_version": "0.1",
+  "esmi_cqi": 0.94,
+  "esmi_radius_mm": 23.0,
+  "esmi_slip_blanked_pct": 1.2,
+  "gate_status": "PASS"
+}

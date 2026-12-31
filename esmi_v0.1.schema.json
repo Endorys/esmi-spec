@@ -1,0 +1,14 @@
+﻿{
+  "$schema": "https://json-schema.org",
+  "title": "ESMI v0.1 Telemetry Packet",
+  "type": "object",
+  "required": ["esmi_version", "esmi_cqi", "esmi_radius_mm", "esmi_slip_blanked_pct", "gate_status"],
+  "properties": {
+    "esmi_version": { "type": "string", "const": "0.1" },
+    "esmi_cqi": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "esmi_radius_mm": { "type": "number", "minimum": 10.5, "maximum": 60.0 },
+    "esmi_slip_blanked_pct": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+    "gate_status": { "type": "string", "enum": ["PASS", "REJECT_AIR_GAP"] }
+  },
+  "additionalProperties": false
+}
